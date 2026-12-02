@@ -11,5 +11,5 @@ wheels/
 
 # Secrets
 .env
-.env.example
 
+!.env.example
